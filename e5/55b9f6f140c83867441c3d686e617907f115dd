@@ -1,0 +1,21 @@
+go.mod
+  s_b083b00720158f::t_b5eb7bbbe9d240 21
+go.sum
+  s_b083b00720158f::t_4e6ee3f807e282 39-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.5",
+  "base_commit_sha": "e555b9f6f140c83867441c3d686e617907f115dd",
+  "prompts": {},
+  "sessions": {
+    "s_b083b00720158f": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_0ec634b57ffe9hkR51AiOBbMAE",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "hugobarzano <hugo.barzanocruz@vonage.com>"
+    }
+  }
+}
