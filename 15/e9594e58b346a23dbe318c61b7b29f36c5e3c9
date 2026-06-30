@@ -1,0 +1,21 @@
+Dockerfile
+  s_b083b00720158f::t_b05fda9b00d37d 7-32
+Makefile
+  s_b083b00720158f::t_2fa70858eb7b19 52-58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.5",
+  "base_commit_sha": "15e9594e58b346a23dbe318c61b7b29f36c5e3c9",
+  "prompts": {},
+  "sessions": {
+    "s_b083b00720158f": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_0ec634b57ffe9hkR51AiOBbMAE",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "hugobarzano <hugo.barzanocruz@vonage.com>"
+    }
+  }
+}
