@@ -49,6 +49,13 @@ docker-img: Dockerfile $(SOURCE_FILES) linux.amd64
 
 docker-img: Dockerfile $(SOURCE_FILES) linux.amd64 linux.arm64
 	@docker buildx build --platform linux/amd64,linux/arm64 \
+		--build-arg LABEL_CREATED="$(shell date -u +'%Y-%m-%dT%H:%M:%SZ')" \
+		--build-arg LABEL_REVISION=$(COMMIT) \
+		--build-arg LABEL_SOURCE=https://github.com/vonage-technology/go-http-echo \
+		--build-arg LABEL_VERSION=$(VERSION) \
+		--build-arg LABEL_BASE_DIGEST="$(shell docker buildx imagetools inspect alpine:3 --format '{{range .Manifest.Manifests}}{{if and (eq .Platform.Architecture "amd64") (eq .Platform.OS "linux")}}{{.Digest}}{{end}}{{end}}' 2>/dev/null || echo 'N/A')" \
+		--build-arg LABEL_URL=https://github.com/vonage-technology/go-http-echo/blob/HEAD/Dockerfile \
+		--build-arg LABEL_DOCUMENTATION=https://github.com/vonage-technology/go-http-echo/blob/HEAD/README.md \
 		-t antonioma/http-echo:latest \
 		-t antonioma/http-echo:$(COMMIT) \
 		-t antonioma/http-echo:$(VERSION) \
